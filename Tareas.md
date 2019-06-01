@@ -1,1 +1,3 @@
-# Tareas
+# Tareas y su asignación a los integrantes
+
+Luego de revisar y analizar los features, se determinaron XX tareas. En la siguiente tabla se desglosan esas tareas, indicando a que historia de usuario pertenecen y a cual estudiante fue asignada para su desarrollo. La última columna indica en que iteración se va a trabajar cada tarea. El desarrollo de este proyecto se estimó en tres iteraciones, para mayor detalle se puede ver el apartado de ***[Projects](https://github.com/aleloria/Proyecto03_Airwar/projects/1)*** en donde se pude apreciar con etiquetas a que usuario pertenece cada tarea y en que iteración debió ser trabajada, así como los tiempos en que cada persona las trabajo, si tuvieron algún problema con el desarrollo o si ya la tarea fue terminada y cerrado el issue.
