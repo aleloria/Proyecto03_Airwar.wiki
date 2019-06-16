@@ -8,7 +8,8 @@ Genera un número aleatorio de rango 0-n (n=cantidad de vertices del grafo) que 
 
 * addEdge
 
-Parses the LetterTiles.txt file that exist on the project root folder, the document contains the letters that will be used to create letter tiles the points that each letter tile yields in game and the amount of letter tiles available for each specific letter. Stores all the created letter tiles in the deck attribute of this class.
+Crea una conección de un vertice dado A a un vertice dado B y viceversa, esto se hace mediante la creación de un nodo nuevo en la lista simple contenida en los indices de los vertices que se desean conectar. En dichos nodos se almacena una referencia a el vertice al cual se hace la conexión y el peso de la conexión.
+
 
 * 
 
