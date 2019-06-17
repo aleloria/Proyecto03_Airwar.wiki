@@ -13,3 +13,6 @@ En ciencias de la computación, una lista enlazada es una de las estructuras de 
 
 ![](https://sites.google.com/a/espe.edu.ec/programacion-ii/_/rsrc/1462365898187/home/listas-enlazadas/lista.png)
 
+Referencias:
+[Lista Enlazada](https://es.wikipedia.org/wiki/Lista_enlazada)
+[Gráfo](https://es.wikipedia.org/wiki/Grafo_(tipo_de_dato_abstracto))
