@@ -14,6 +14,8 @@ Crea una conección de un vertice dado A a un vertice dado B y viceversa, esto s
 Toma el array con las posiciones (x,y) de cada vertice en la interfaz gráfica y sus posiciones según cuadrante (cuadrantes posibles son: 1,2,3. El cuadrante 2 es el unico que contiene geografía marina en el mapa de juego), toma el vertice inicial y el vertice final, el cual es generado aleatoreamente en el método generatePath.
 Seguidamente, calcula la distancia entre ambos vertices utilizando el teorema de pitágoras generalizado para distancia entre dos puntos dado por:
 ![](https://www.mathopenref.com/images/coord/dist.gif)
+Con: D = distancia entre los puntos, dx = diferencia entre coordenadas x de cada punto, dy = diferencia entre coordenadas y de cada punto.
+
 
 
 * Dijkstra
