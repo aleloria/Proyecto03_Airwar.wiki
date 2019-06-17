@@ -7,7 +7,13 @@ Genera un número aleatorio de rango 0-n (n=cantidad de vertices del grafo) que 
 
 * addEdge
 
-Crea una conección de un vertice dado A a un vertice dado B y viceversa, esto se hace mediante la creación de un nodo nuevo en la lista simple contenida en los indices de los vertices que se desean conectar. En dichos nodos se almacena una referencia a el vertice al cual se hace la conexión y el peso de la conexión.
+Crea una conección de un vertice dado A a un vertice dado B y viceversa, esto se hace mediante la creación de un nodo nuevo en la lista simple contenida en los indices de los vertices que se desean conectar. En dichos nodos se almacena una referencia a el vertice al cual se hace la conexión y el peso de la conexión (para generación del peso vease el siguiente algoritmo).
+
+* generateWeight
+
+Toma el array con las posiciones (x,y) de cada vertice en la interfaz gráfica y sus posiciones según cuadrante (cuadrantes posibles son: 1,2,3. El cuadrante 2 es el unico que contiene geografía marina en el mapa de juego), toma el vertice inicial y el vertice final, el cual es generado aleatoreamente en el método generatePath.
+Seguidamente, calcula la distancia entre ambos vertices utilizando el teorema de pitágoras generalizado para distancia entre dos puntos dado por:
+![](https://www.mathopenref.com/images/coord/dist.gif)
 
 
 * Dijkstra
