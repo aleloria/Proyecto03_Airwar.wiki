@@ -1,4 +1,6 @@
-# Diagrama de Clases
+A continuación, se muestra el diagrama de clases de diseño para el proyecto:
+
+
 
 ![](https://github.com/aleloria/Proyecto03_Airwar/blob/master/Images/Diagrama%20de%20clases%20AIRWAR.JPG)
 
