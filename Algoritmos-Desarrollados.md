@@ -16,6 +16,8 @@ Seguidamente, calcula la distancia entre ambos vertices utilizando el teorema de
 ![](https://www.mathopenref.com/images/coord/dist.gif)
 Con: D = distancia entre los puntos, dx = diferencia entre coordenadas x de cada punto, dy = diferencia entre coordenadas y de cada punto.
 
+Si alguno de los puntos se encuentra en el cuadrante 1, entonces duplica el valor del peso calculado mediante el teorema matemático mencionado.
+
 
 
 * Dijkstra
